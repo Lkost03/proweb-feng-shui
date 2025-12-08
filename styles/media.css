@@ -1,0 +1,138 @@
+@media (max-width: 1700px) {
+    .shop__box {
+        grid-template-columns: repeat(1, 840px);
+        justify-content: center;
+    }
+
+    .bestseller__box {
+        grid-template-columns: repeat(2, 552px);
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .container {
+        max-width: 1140px;
+        width: 100%;
+    }
+
+    .footer__list {
+        gap: 130px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .bestseller__box {
+        grid-template-columns: repeat(1, 552px);
+    }
+}
+
+@media (max-width: 992px) {
+    .nav {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer {
+        padding: 100px 0;
+    }
+
+    .footer__items {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .shop__box {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .footer__box-title {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .intro__title {
+        font-size: 55px;
+    }
+
+    .intro__text {
+        font-size: 20px;
+    }
+
+    .nav__list {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .footer__list {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .intro__link {
+        max-width: 200px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .shop__box-item-salle {
+        font-size: 18px;
+        width: 90px;
+        height: 40px;
+    }
+
+    .shop__box-item-price {
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    .shop__box-item-size {
+        margin-top: 10px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .bestseller__box {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .bestseller__box-item-img {
+        width: 100%;
+    }
+
+    .shop__box-item-price,
+    .shop__box-item-size,
+    .shop__box-item-color {
+        display: none;
+    }
+
+    .shop__box-item-title {
+        font-size: 10px;
+    }
+
+    .shop__box-item-salle {
+        font-size: 10px;
+        width: 50px;
+        height: 20px;
+    }
+
+    .bestseller__box-item {
+        max-height: 800px;
+        height: 100%;
+    }
+
+    .bestseller__box-item-bottom {
+        display: none;
+    }
+
+    .bestseller__item-top-sale {
+        margin-right: 100px;
+    }
+}
